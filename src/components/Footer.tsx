@@ -1,4 +1,4 @@
-import { ArrowRight, Check, MessageCircle } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -8,7 +8,7 @@ import {
   INSTAGRAM_URL,
   WHATSAPP_DISPLAY,
 } from '../utils/whatsapp';
-import { BrandLogo, InstagramIcon } from './BrandLogo';
+import { BrandLogo, InstagramIcon, WhatsAppIcon } from './BrandLogo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -87,7 +87,7 @@ export function Footer({ onNavigate }: { onNavigate: (href: string) => void }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#D79D96]/35 bg-white/[0.04] hover:bg-[#9E5657] hover:border-[#9E5657] text-xs text-[#F5ECEB] transition-colors"
               >
-                <MessageCircle size={14} className="text-[#D79D96]" />
+                <WhatsAppIcon size={15} colored />
                 <span>WhatsApp: {WHATSAPP_DISPLAY}</span>
               </a>
             </div>

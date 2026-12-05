@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   Copy,
   ExternalLink,
-  MessageCircle,
   Minus,
   Plus,
   ShoppingBag,
@@ -20,6 +19,7 @@ import {
   buildWhatsAppUrl,
   WHATSAPP_DISPLAY,
 } from '../utils/whatsapp';
+import { WhatsAppIcon } from './BrandLogo';
 
 const FREE_SHIPPING_THRESHOLD = 999;
 
@@ -199,7 +199,7 @@ export function CartDrawer() {
                       rel="noopener noreferrer"
                       className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-full bg-[#1A1718] hover:bg-[#9E5657] text-[#FCF9F8] text-[10.5px] font-mono uppercase tracking-[0.18em] transition-colors"
                     >
-                      <MessageCircle size={14} />
+                      <WhatsAppIcon size={16} colored />
                       <span>Open WhatsApp Chat</span>
                       <ExternalLink size={12} />
                     </a>
@@ -320,7 +320,7 @@ export function CartDrawer() {
               ) : (
                 <form id="checkout-form" onSubmit={handleCheckoutSubmit} className="space-y-4">
                   <div className="p-3.5 rounded-2xl bg-[#F5ECEB] border border-[#D79D96]/25 text-xs text-[#1A1718]/80 flex items-start gap-2.5">
-                    <MessageCircle size={15} className="text-[#9E5657] shrink-0 mt-0.5" />
+                    <WhatsAppIcon size={17} colored />
                     <span>
                       Your complete itemized shopping bag &amp; shipping details will be sent directly
                       to our WhatsApp order desk (<strong className="font-mono">{WHATSAPP_DISPLAY}</strong>).
@@ -443,7 +443,7 @@ export function CartDrawer() {
                       form="checkout-form"
                       className="flex-1 inline-flex items-center justify-center gap-2 py-3.5 rounded-full bg-[#9E5657] hover:bg-[#1A1718] text-white text-[10.5px] font-mono uppercase tracking-[0.18em] transition-colors cursor-pointer"
                     >
-                      <MessageCircle size={14} />
+                      <WhatsAppIcon size={15} />
                       <span>Send Order to WhatsApp</span>
                     </button>
                   </div>

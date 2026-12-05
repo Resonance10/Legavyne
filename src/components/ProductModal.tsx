@@ -1,9 +1,10 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { Check, Heart, MessageCircle, Ruler, ShoppingBag, Sparkles, X } from 'lucide-react';
+import { Check, Heart, Ruler, ShoppingBag, Sparkles, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { type GarmentSize, PRODUCTS } from '../data/products';
 import { useStore } from '../context/StoreContext';
 import { buildSingleProductWhatsAppUrl } from '../utils/whatsapp';
+import { WhatsAppIcon } from './BrandLogo';
 
 export function ProductModal() {
   const {
@@ -254,7 +255,7 @@ export function ProductModal() {
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-full border border-[#1A1718]/16 hover:border-[#D79D96] bg-[#F5ECEB]/75 hover:bg-[#F5ECEB] text-[#1A1718] text-[10.5px] font-mono uppercase tracking-[0.18em] transition-colors"
               >
-                <MessageCircle size={13} className="text-[#9E5657]" />
+                <WhatsAppIcon size={15} colored />
                 <span>Order Single Piece via WhatsApp ({selectedSize})</span>
               </a>
             </div>

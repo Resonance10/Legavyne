@@ -1,11 +1,12 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { MessageCircle, Send, ShoppingBag, Sparkles, X } from 'lucide-react';
+import { Send, ShoppingBag, Sparkles, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import {
   buildWhatsAppUrl,
   WHATSAPP_DISPLAY,
 } from '../utils/whatsapp';
+import { WhatsAppIcon } from './BrandLogo';
 
 const QUICK_PROMPTS = [
   'Help me choose a size (XS–XXL)',
@@ -162,13 +163,9 @@ export function WhatsAppPopup() {
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-label={open ? 'Close WhatsApp Concierge' : 'Open WhatsApp Order Concierge'}
-        className="inline-flex items-center gap-2.5 px-4.5 py-3 rounded-full bg-[#1A1718] hover:bg-[#9E5657] text-[#FCF9F8] border border-[#D79D96]/45 shadow-2xl transition-colors cursor-pointer"
+        className="inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#1A1718] hover:bg-[#9E5657] text-[#FCF9F8] border border-[#D79D96]/45 shadow-2xl transition-colors cursor-pointer"
       >
-        <span className="relative flex h-2 w-2">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-75" />
-          <span className="relative inline-flex rounded-full h-2 w-2 bg-[#25D366]" />
-        </span>
-        <MessageCircle size={16} className="text-[#D79D96]" />
+        <WhatsAppIcon size={19} colored />
         <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.2em]">
           WhatsApp Order
         </span>
